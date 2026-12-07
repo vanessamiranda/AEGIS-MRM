@@ -1,0 +1,61 @@
+use_case,case_id,error,score,threshold,ground_truth,largest_tested_sensitivity,counterfactual_score,crosses_threshold,review_status,proposed_action
+fraud,fraud-100-040001,false_positive,0.026903394952190733,0.01,0,auth_failure,0.004946760001381568,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040002,false_positive,0.018784185079986564,0.01,0,new_device,0.0060186239460708,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040004,false_positive,0.012248536584979415,0.01,0,auth_failure,0.0022248084018345196,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040005,false_positive,0.024816033407753745,0.01,0,new_device,0.007984640213104344,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040013,false_positive,0.0483010153022305,0.01,0,new_device,0.015799071570149054,False,simulated; human adjudication required,review restriction
+fraud,fraud-100-040023,false_positive,0.012849211247989984,0.01,0,new_device,0.004100150341036887,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040042,false_positive,0.017360304924908473,0.01,0,new_beneficiary,0.007512000984045169,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040046,false_positive,0.017651064962981352,0.01,0,amount_ratio,0.0033071532443372663,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040053,false_positive,0.01056396582243126,0.01,0,auth_failure,0.0019161508009902445,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040054,false_positive,0.010202183743370646,0.01,0,new_beneficiary,0.004396432613273575,True,simulated; human adjudication required,review restriction
+fraud,fraud-100-040407,false_negative,0.006615600341096768,0.01,1,geo_anomaly,0.002742867290215432,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-040675,false_negative,0.005986212826198908,0.01,1,velocity,0.0037354830034977385,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-040677,false_negative,0.00511902121986091,0.01,1,amount_ratio,0.003054289674291056,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-040696,false_negative,0.002172099066551518,0.01,1,velocity,0.0034841419675506443,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-040802,false_negative,0.00836566804457399,0.01,1,velocity,0.003259536707778629,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-040967,false_negative,0.0034188808322606016,0.01,1,tenure_months,0.0024508824445937717,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-041796,false_negative,0.0032423338799102003,0.01,1,tenure_months,0.006420875336647404,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-042307,false_negative,0.0065584986692564275,0.01,1,amount_ratio,0.0036126062938585,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-042311,false_negative,0.005499044056606314,0.01,1,amount_ratio,0.0035819250253840114,False,simulated; human adjudication required,investigate missed risk
+fraud,fraud-100-042344,false_negative,0.0016941868824655558,0.01,1,amount_ratio,0.0024884920087158828,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008004,false_positive,0.057082427791167775,0.02,0,unmanaged_device,0.026903086307164564,False,simulated; human adjudication required,review restriction
+dlp,dlp-101-008005,false_positive,0.12383374858566795,0.02,0,external_destination,0.03886616092443807,False,simulated; human adjudication required,review restriction
+dlp,dlp-101-008008,false_positive,0.11472799430301316,0.02,0,external_destination,0.03575329810214645,False,simulated; human adjudication required,review restriction
+dlp,dlp-101-008010,false_positive,0.05161555944410405,0.02,0,sensitivity,0.013599632034016998,True,simulated; human adjudication required,review restriction
+dlp,dlp-101-008011,false_positive,0.045514148757482956,0.02,0,external_destination,0.01345944494519101,True,simulated; human adjudication required,review restriction
+dlp,dlp-101-008013,false_positive,0.14742776427310353,0.02,0,external_destination,0.04714236746088033,False,simulated; human adjudication required,review restriction
+dlp,dlp-101-008015,false_positive,0.03899767528430465,0.02,0,sensitivity,0.010175370931954076,True,simulated; human adjudication required,review restriction
+dlp,dlp-101-008016,false_positive,0.2774510136392858,0.02,0,external_destination,0.09898847703572138,False,simulated; human adjudication required,review restriction
+dlp,dlp-101-008017,false_positive,0.020018013149537515,0.02,0,sensitivity,0.0101765245280033,True,simulated; human adjudication required,review restriction
+dlp,dlp-101-008020,false_positive,0.027173382350600205,0.02,0,encrypted,0.013720981567943108,True,simulated; human adjudication required,review restriction
+dlp,dlp-101-008189,false_negative,0.01502099505806831,0.02,1,encrypted,0.007538113962821954,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008405,false_negative,0.0164179302202539,0.02,1,sensitivity,0.008331309355062228,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008464,false_negative,0.018132511421886086,0.02,1,sensitivity,0.00920928397501564,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008710,false_negative,0.004210687168130693,0.02,1,sensitivity,0.008331309355062228,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008763,false_negative,0.012047640347467857,0.02,1,file_volume,0.00893051905566387,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008860,false_negative,0.0164179302202539,0.02,1,sensitivity,0.008331309355062228,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-008931,false_negative,0.0183163478855978,0.02,1,encrypted,0.009207194150322813,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-009042,false_negative,0.0051474197142779505,0.02,1,sensitivity,0.010175370931954076,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-009528,false_negative,0.014866377161298383,0.02,1,sensitivity,0.007538113962821954,False,simulated; human adjudication required,investigate missed risk
+dlp,dlp-101-009594,false_negative,0.00768723396712828,0.02,1,sensitivity,0.015158251710535713,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012011,false_positive,0.5514016791985339,0.17500000000000002,0,policy_signal,0.2367227894452139,False,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012021,false_positive,0.4330466730705436,0.17500000000000002,0,policy_signal,0.1615827317685684,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012024,false_positive,0.2282797671430805,0.17500000000000002,0,policy_signal,0.06945332309848806,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012029,false_positive,0.2282864102850663,0.17500000000000002,0,policy_signal,0.5396800562252345,False,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012030,false_positive,0.21396944017902617,0.17500000000000002,0,repeat_signal,0.10721719965701132,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012034,false_positive,0.3859114682961542,0.17500000000000002,0,policy_signal,0.13686237704488363,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012037,false_positive,0.3037920156404968,0.17500000000000002,0,policy_signal,0.09917971301007954,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012049,false_positive,0.41668057195081826,0.17500000000000002,0,policy_signal,0.15271260608387838,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012055,false_positive,0.2993172442135048,0.17500000000000002,0,policy_signal,0.09729762249930418,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012065,false_positive,0.26084801346995035,0.17500000000000002,0,policy_signal,0.08176284251900003,True,simulated; human adjudication required,review restriction
+recommendation,recommendation-102-012001,false_negative,0.14889617568339,0.17500000000000002,1,report_rate,0.08399473850957401,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012007,false_negative,0.047270415098352975,0.17500000000000002,1,policy_signal,0.16432696052767456,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012008,false_negative,0.09313366021369127,0.17500000000000002,1,report_rate,0.08399473850957401,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012041,false_negative,0.09379788463414648,0.17500000000000002,1,context_ambiguity,0.07404946282020848,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012063,false_negative,0.12194268413986559,0.17500000000000002,1,report_rate,0.08083716465301274,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012074,false_negative,0.12447087441489832,0.17500000000000002,1,educational_context,0.2791010691271925,True,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012167,false_negative,0.05748233351367514,0.17500000000000002,1,policy_signal,0.19466003928532574,True,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012226,false_negative,0.16581725979313414,0.17500000000000002,1,educational_context,0.3512077883213411,True,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012237,false_negative,0.0027515085640321727,0.17500000000000002,1,policy_signal,0.041538195392216044,False,simulated; human adjudication required,investigate missed risk
+recommendation,recommendation-102-012296,false_negative,0.08287031871131065,0.17500000000000002,1,educational_context,0.197476709325294,True,simulated; human adjudication required,investigate missed risk

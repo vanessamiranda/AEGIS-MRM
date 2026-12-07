@@ -1,0 +1,4 @@
+use_case,score_psi,holdout_prevalence,shift_prevalence,threshold,validation_constraints_met
+fraud,0.07390795718700617,0.0092,0.0099,0.01,True
+dlp,0.22785748331584688,0.0505,0.072,0.02,False
+recommendation,0.21381164929851001,0.119,0.18766666666666668,0.17500000000000002,True
