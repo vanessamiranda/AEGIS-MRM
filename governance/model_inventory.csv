@@ -1,0 +1,4 @@
+model_id,use_case,version,materiality_proposed,accountable_role,stage,decision
+MRM-01,fraud,2.0,high,fraud risk owner,offline benchmark,not approved
+MRM-02,DLP,2.0,high,information security owner,offline benchmark,not approved
+MRM-03,recommendation,2.0,high,platform safety owner,offline benchmark,not approved

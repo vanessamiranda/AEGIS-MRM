@@ -1,0 +1,9 @@
+control,risk,proposed_owner,evidence,status
+C01,label leakage,model developer,data dictionary and feature exclusion,synthetic test only
+C02,threshold overfit,validator,validation grid and holdout metrics,synthetic test only
+C03,excessive alerts,operations owner,alert rate and threshold grid,failed holdout or validation gate
+C04,missed risk,risk owner,recall and false negatives,requires further challenge
+C05,drift,model owner,score PSI and shifted performance,synthetic stress only
+C06,disparate impact,risk owner,subgroup metrics,random cohorts not fairness evidence
+C07,incorrect restriction,operations owner,exception cases and playbook,proposed human review
+C08,unauthorised change,change authority,versioned evidence and approval record,proposed
